@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+
+# Logs / training artifacts (optional: keep out of git)
+logs_fetch_obstacle*/
+*.zip
+*.pkl
+evaluations.npz
+monitor.csv
+progress.csv
