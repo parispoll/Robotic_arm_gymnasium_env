@@ -23,6 +23,7 @@ Train a Fetch robot arm to reach a target while avoiding a static obstacle.
 
 
 
+```text
 rl_robot_arm/
 │
 ├── fetch_obstacle_env.py # Main custom Gym environment
@@ -43,7 +44,7 @@ rl_robot_arm/
 ├── run_fetch_obstacle_sac.py # Visual simulation (human render)
 │
 └── logs_fetch_obstacle_* # Training runs (models, vecnormalize, best checkpoints)
-
+```
 
 ---
 
@@ -82,35 +83,19 @@ This must support batched inputs.
 
 ---
 
-## 4) Setup & Run Commands
+## 4) Setup and run
 
-### Activate your venv
+Activate your existing Python environment from the repository directory. The repository does not currently provide a dependency lockfile; its scripts require the relevant MuJoCo, Gymnasium, Stable-Baselines3 and robotics dependencies.
+
 ```bash
-cd ~/rl_robot_arm
 source .venv/bin/activate
-
----
-
-## 4) Setup & Run Commands
-
-### Activate your venv
-```bash
-cd ~/rl_robot_arm
-source .venv/bin/activate
-
 python train_fetch_obstacle_sac.py
+```
 
-10) Recommended Workflow
+## Recommended workflow
 
-Pick phase settings in training script (ENV_KWARGS)
-
-Set a unique log folder/name
-
-Train
-
-Evaluate (eval_fetch_obstacle_sac.py)
-
-Visualize (run_fetch_obstacle_sac.py)
-
-Commit stable changes
-
+1. Choose phase settings in the training script (`ENV_KWARGS`).
+2. Set a unique log folder and train.
+3. Evaluate with `eval_fetch_obstacle_sac.py`.
+4. Visualize with `run_fetch_obstacle_sac.py`.
+5. Commit stable changes.
